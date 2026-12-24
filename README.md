@@ -127,7 +127,7 @@ print(len(out), 'rows written to generated_negative_rows.csv')
 (The same program is `generate.py`.)
 
 - **Distribution.** Titers are uniform on [230, 1400), rounded to integers. Every reproduced row has `Status` "Negative".
-- **Stream positions.** All 1,222 rows use positions 0–1199 of one seed-42 stream. Within each run, consecutive rows take consecutive draws. The runs do not follow file order: the first run in the file (line 8) starts at position 100, and positions 0–43 are on lines 244–287. Positions 0–99 are used twice: by Beheira and Gharbia, and again by Luxor and Asyut (checks 11–12).
+- **Stream positions.** All 1,222 rows use positions 0–1199 of one seed-42 stream. Within each run, consecutive rows take consecutive draws. The runs do not follow file order: the first run in the file (line 8) starts at position 100, and positions 0–43 are on lines 244–287. 95 of positions 0–99 are used twice: by Beheira and Gharbia, and again by Luxor and Asyut (checks 11–12).
 - **Derived columns.** `S/P ratio` is computed from the **rounded** titer and `Abs` from the **rounded** S/P. This holds for every one of the 6,000 rows of the file, not only the reproduced ones (checks 1–2). Going the other way, from the printed S/P ratio to the printed titer, works for only 2,417 of 6,000 rows.
 - The paper does not say that any values were simulated.
 
@@ -230,7 +230,7 @@ Fig. 4 of Saeed et al. 2026 (CC BY 4.0), with the Additional file 4 values drawn
 - **The other 85 negative rows.** 27 have titers below 230 and one has 1,452, outside the pool's range. The other 57 are inside the range, but no pool run of 3 or more matches them. Two of them are the replaced values in observation 8.
 - **The 4,693 positive titers.** None reproduced. The positives lie in governorate-specific ranges, for example 2,000–2,999 for Asyut, Minya and Luxor at 16 weeks and 3,000–3,999 for Asyut and Luxor at 35 weeks (check 15). The CPU screen of the positive titers, of their log10, and of the S/P ratios found no generator stream (`screen/`).
 - **Fig. 1 Production and Fig. 2B Delta.** Both bars are higher, with larger error bars, than the file gives for the same groups. Both imply about 57,000 more titer units in the 35-week Delta rows. The Fig. 4B Delta bars agree with the file. One possible explanation is that these two bars were drawn from a different version of the 35-week Delta data. This was not checked.
-- **The order of pool positions.** Why the runs use the pool in the order they do, and why positions 0–99 are used twice, is not known.
+- **The order of pool positions.** Why the runs use the pool in the order they do, and why 95 of positions 0–99 are used twice, is not known.
 - **Additional file 5** (RT-qPCR Ct values, 80 pools). The screen found no match (`screen/`).
 
 ## Open checks
